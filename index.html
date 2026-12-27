@@ -11,19 +11,15 @@
 
     gtag('config', 'G-4FJ0THPJK6');
   </script>
-  <meta charset="utf-8" />
-  <meta content="width=device-width, initial-scale=1.0" name="viewport" />
-  <title>WebArtisan - Biznes üçün saytların hazırlanması və texniki dəstək</title>
-  <link href="https://fonts.googleapis.com" rel="preconnect" />
-  <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WebArtisan - Biznes üçün saytların hazırlanması</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link
-    href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:ital,wght@0,300..900;1,300..900&amp;family=JetBrains+Mono:wght@400;500;600;700&amp;display=swap"
-    rel="stylesheet" />
-  <link
-    href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
-    rel="stylesheet" />
-  <link rel="stylesheet" href="/src/css/style.css?v=1" />
-
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=IBM+Plex+Mono:wght@400;500&amp;family=Outfit:wght@600;700&amp;display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="/src/css/style.css?v=1">
   <link rel="canonical" href="https://webartisan.one">
   <link rel="apple-touch-icon" sizes="180x180" href="/src/favicon/apple-touch-icon.png">
   <link rel="icon" type="image/png" sizes="32x32" href="/src/favicon/favicon-32x32.png">
@@ -70,630 +66,779 @@ In your html page, add the snippet and call gtag_report_conversion when someone 
 </head>
 
 <body>
-  <!-- Top Navigation Bar -->
-  <header class="header">
+
+  <!-- Header -->
+  <header class="site-header">
     <div class="container header-inner">
-      <a class="brand" href="#">
-        <div class="brand-logo">
-          <img src="/src/img/logo.jpg" alt="logo" />
-        </div>
-        <div class="brand-text">
-          <span class="brand-name">
-            WebArtisan
-          </span>
-          <span class="brand-sub">
-            Biznes üçün saytların hazırlanması
-          </span>
-        </div>
+      <a href="#top" class="brand" aria-label="WebArtisan Ana səhifə">
+        <svg class="brand-mark" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <rect width="40" height="40" rx="6" fill="#00288E"></rect>
+          <path d="M10 14L14.5 26L18.5 16L22.5 26L27 14" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round"
+            stroke-linejoin="round"></path>
+          <circle cx="30.5" cy="25.5" r="2.5" fill="#FE932C"></circle>
+        </svg>
+        <span class="brand-text">
+          <span class="brand-name">WebArtisan</span>
+          <span class="brand-sub">Veb-proqramlaşdırma</span>
+        </span>
       </a>
-      <nav class="nav-desktop">
-        <a class="nav-link" href="#about">Haqqımda</a>
-        <a class="nav-link" href="#services">Xidmətlər</a>
-        <a class="nav-link" href="#advantages">Üstünlüklər</a>
-        <a class="nav-link" href="#portfolio">Portfolio</a>
-        <a class="nav-link" href="#contacts">Əlaqə</a>
+
+      <nav class="nav-links" aria-label="Əsas naviqasiya">
+        <a href="#about" class="nav-link">Haqqımda</a>
+        <a href="#services" class="nav-link">Xidmətlər</a>
+        <a href="#benefits" class="nav-link">Üstünlüklər</a>
+        <a href="#portfolio" class="nav-link">Portfolio</a>
+        <a href="#contact" class="nav-link">Əlaqə</a>
       </nav>
+
       <div class="header-actions">
-        <a class="btn-header-wa" href="https://wa.me/994516828065" rel="noopener noreferrer" target="_blank"
-          onclick="gtag_report_conversion();fbq('track', 'Contact');">
-          <span class="material-symbols-outlined icon-18" data-icon="chat">chat</span>
-          <span>WhatsApp-da yazın</span>
+        <a href="https://wa.me/994516828065" target="_blank" rel="noopener noreferrer"
+          onclick="gtag_report_conversion();fbq('track', 'Contact');" class="btn btn-primary btn-sm">
+          WhatsApp-da yazın
         </a>
-        <button aria-label="Menyunu aç" class="mobile-menu-btn" id="mobile-menu-btn" type="button">
-          <span class="material-symbols-outlined icon-24" id="burger-icon">menu</span>
-          <span class="material-symbols-outlined hidden icon-24" id="close-icon">close</span>
+        <button type="button" class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mobileDrawer"
+          aria-label="Menyunu aç">
+          <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7"></line>
+            <line x1="4" y1="12" x2="20" y2="12"></line>
+            <line x1="4" y1="17" x2="20" y2="17"></line>
+          </svg>
         </button>
       </div>
     </div>
-    <div class="mobile-menu" id="mobile-menu">
-      <nav class="mobile-nav">
-        <a class="mobile-nav-link" href="#about">Haqqımda</a>
-        <a class="mobile-nav-link" href="#services">Xidmətlər</a>
-        <a class="mobile-nav-link" href="#advantages">Üstünlüklər</a>
-        <a class="mobile-nav-link" href="#portfolio">Portfolio</a>
-        <a class="mobile-nav-link" href="#contacts">Əlaqə</a>
-        <div class="mobile-menu-cta">
-          <a class="mobile-menu-wa" href="https://wa.me/994516828065" rel="noopener noreferrer" target="_blank"
-            onclick="gtag_report_conversion();fbq('track', 'Contact');">
-            <span class="material-symbols-outlined icon-18">chat</span>
-            <span>WhatsApp-da yazın</span>
-          </a>
-        </div>
+
+    <div class="mobile-drawer" id="mobileDrawer" hidden>
+      <nav class="mobile-nav-list" aria-label="Mobil naviqasiya">
+        <a href="#about" class="mobile-nav-link">Haqqımda</a>
+        <a href="#services" class="mobile-nav-link">Xidmətlər</a>
+        <a href="#benefits" class="mobile-nav-link">Üstünlüklər</a>
+        <a href="#portfolio" class="mobile-nav-link">Portfolio</a>
+        <a href="#contact" class="mobile-nav-link">Əlaqə</a>
       </nav>
+      <a href="https://wa.me/994516828065" target="_blank" rel="noopener noreferrer"
+        onclick="gtag_report_conversion();fbq('track', 'Contact');" class="btn btn-primary" style="width: 100%;">
+        WhatsApp-da yazın
+      </a>
     </div>
   </header>
-  <main class="site-main">
-    <!-- HERO SECTION -->
+
+  <main id="top">
+    <!-- Hero -->
     <section class="hero-section">
-      <div class="container">
-        <div class="hero-grid">
-          <div class="hero-content">
-            <div class="tech-pill">
-              <span class="pulse-dot-wrap">
-                <span class="pulse-ping"></span>
-                <span class="pulse-dot"></span>
-              </span>
-              <span>Yeni layihələr üçün hazıram</span>
-            </div>
-            <h1 class="hero-title">
-              Biznes üçün saytların hazırlanması və texniki dəstək xidməti
-            </h1>
-            <p class="hero-desc">
-              Yeni veb-saytlar hazırlayıram və hazır layihələrə texniki dəstək göstərirəm. Ödəniş mərhələli şəkildə
-              edilir.
-            </p>
-            <div class="chips-group">
-              <span class="chip-item">
-                <span class="material-symbols-outlined chip-icon-verified"
-                  data-icon="verified_user">verified_user</span>
-                <span>Saytın koduna zəmanət</span>
-              </span>
-              <span class="chip-item">
-                <span class="material-symbols-outlined chip-icon" data-icon="code">code</span>
-                Mobil telefon və planşetlərə uyğunlaşdırma
-              </span>
-              <span class="chip-item">
-                <span class="material-symbols-outlined chip-icon" data-icon="forum">forum</span>
-                Vasitəçilərsiz, birbaşa işləyirəm
-              </span>
-            </div>
-            <div class="hero-actions">
-              <a class="btn-wa-primary" href="https://wa.me/994516828065" rel="noopener noreferrer" target="_blank"
-                onclick="gtag_report_conversion();fbq('track', 'Contact');">
-                <span class="material-symbols-outlined icon-20" data-icon="chat">chat</span>
-                <span>Layihəni WhatsApp-da müzakirə edək</span>
-              </a>
-              <a class="btn-outline" href="#services">
-                <span>Xidmətlər</span>
-                <span class="material-symbols-outlined icon-16" data-icon="arrow_forward">arrow_forward</span>
-              </a>
-            </div>
+      <div class="container hero-grid">
+        <div>
+          <div class="status-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>Yeni layihələr üçün hazıram</span>
           </div>
-          <div>
-            <div class="hero-image-frame">
-              <img alt="Иллюстрация разработки сайтов и рабочих интерфейсов"
-                src="https://lh3.googleusercontent.com/aida-public/AB6AXuA4XxrLxPXPIo0fMZJp8DQc741ID1q5RF_JOE0zUo16mbX_CgmS9RlPzedtkpo_R51W1jBZIJlnFQZrE4jvX_K54hTphZWUWXuGwvoxMJ7wU8X3CENDfqfCksJx_hUpoum-VaOdQPYsGKmBfeQD9v9XtBKDtj2RvWdzD5XJFVvSwqSkrI2JHMtlWrXpMv1PO6hMTygW4BPXrB-1QHsgpRtfZijYMcsuCTkZ0AEeFQE"
-                class="hero-image" />
-            </div>
+          <h1 class="hero-title">Biznes üçün saytların hazırlanması və texniki dəstək</h1>
+          <p class="hero-desc">
+            Yeni veb-saytlar hazırlayıram və hazır layihələrə texniki dəstək göstərirəm. Ödəniş mərhələli şəkildə
+            edilir.
+          </p>
+          <div class="hero-cta-row">
+            <a href="https://wa.me/994516828065" target="_blank"
+              onclick="gtag_report_conversion();fbq('track', 'Contact');" rel="noopener noreferrer"
+              class="btn btn-primary">
+              <span>Layihəni müzakirə edək</span>
+              <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+            <a href="#services" class="btn btn-outline">Xidmətlər və qiymətlər</a>
           </div>
+        </div>
+
+        <div class="hero-media">
+          <img src="/src/img/header-banner.jpg" alt="Veb-saytların hazırlanması və interfeys dizaynı">
         </div>
       </div>
     </section>
-    <!-- ABOUT SECTION -->
-    <section class="section-wrap section-white" id="about">
-      <div class="container">
-        <div class="section-header-about">
-          <div class="section-label">
-            Haqqımda
+
+    <!-- About & Principles -->
+    <section id="about" class="section section--surface">
+      <div class="container about-grid">
+        <div>
+          <span class="section-eyebrow">Haqqımda</span>
+          <h2 class="section-title">7 ildən çox praktik veb-proqramlaşdırma təcrübəsi</h2>
+          <div class="about-copy">
+            <p>
+              Fərdi veb-proqramlaşdırma ilə məşğulam: vizit saytlarından onlayn servislərə qədər. PHP, MySQL,
+              JavaScript, HTML və CSS ilə işləyirəm. Həm server, həm də istifadəçi tərəfini hazırlayır, API yaradır və
+              üçüncü tərəf xidmətlərlə inteqrasiyanı həyata keçirirəm.
+            </p>
+            <p>
+              İşimdə praktik yanaşmaya üstünlük verirəm: aydın layihə strukturu, keyfiyyətli kod və yalnız tapşırığın
+              həlli üçün həqiqətən lazım olan alətlər. Tək, birbaşa sifarişçi ilə, vasitəçilərsiz və layihəni üçüncü
+              tərəf icraçılara ötürmədən işləyirəm. Tapşırığınız və ya ideyanız var? Gəlin onun həyata keçirilməsini
+              müzakirə edək.
+            </p>
           </div>
-          <h2 class="section-title">
-            7 ildən çox təcrübə.
-          </h2>
+          <div class="stack-row" aria-label="Texnologiyalar">
+            <span class="tag-mono">HTML5</span>
+            <span class="tag-mono">CSS3</span>
+            <span class="tag-mono">JavaScript</span>
+            <span class="tag-mono">PHP</span>
+            <span class="tag-mono">MySQL</span>
+            <span class="tag-mono">Redis</span>
+          </div>
         </div>
-        <div class="about-grid">
-          <div>
-            <div class="about-paragraphs">
-              <p>
-                Fərdi veb-proqramlaşdırma ilə məşğulam: vizit saytlarından onlayn servislərə qədər. PHP, MySQL,
-                JavaScript, HTML və CSS ilə işləyirəm. Həm server, həm də istifadəçi tərəfini hazırlayır, API yaradır və
-                üçüncü tərəf xidmətlərlə inteqrasiyanı həyata keçirirəm.
+
+        <aside class="principles-card">
+          <h3>İş prinsiplərim</h3>
+          <ul class="principles-list">
+            <li class="principles-item">
+              <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="20 6 9 17 4 12"></polyline>
+              </svg>
+              <span>Əvvəlcə tapşırığı tam araşdırıram, daha sonra müddəti və qiyməti təyin edirəm.</span>
+            </li>
+            <li class="principles-item">
+              <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="20 6 9 17 4 12"></polyline>
+              </svg>
+              <span>Ödəniş işlər yerinə yetirildikcə, mərhələli şəkildə edilir.</span>
+            </li>
+            <li class="principles-item">
+              <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="20 6 9 17 4 12"></polyline>
+              </svg>
+              <span>Kodun düzgün işləməsinə və təhlükəsizliyinə zəmanət verirəm.</span>
+            </li>
+            <li class="principles-item">
+              <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="20 6 9 17 4 12"></polyline>
+              </svg>
+              <span>İş saatlarında 15 dəqiqə ərzində cavab verirəm.</span>
+            </li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Services: 3 packages -->
+    <section id="services" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Əsas istiqamətlər</span>
+          <h2 class="section-title">Layihənizin miqyasına uyğun sayt paketləri</h2>
+          <p class="section-lead">
+            Hər paketə mobil uyğunluq, təmiz kod və təhvil sonrası texniki dəstək daxildir.
+          </p>
+        </div>
+
+        <div class="pricing-grid">
+          <!-- Tier 1: 1-3 page site -->
+          <article class="pricing-card">
+            <div>
+              <div class="pricing-top">
+                <span class="pricing-tier-code">PAKET 01</span>
+                <span class="pricing-badge">Başlanğıc</span>
+              </div>
+              <h3 class="pricing-title">1–3 səhifəlik sayt</h3>
+              <p class="pricing-subtitle">
+                Vizitka sayt, xidmət təqdimatı və ya reklam kampaniyaları üçün yığcam landing səhifə.
               </p>
-              <p>
-                İşimdə praktik yanaşmaya üstünlük verirəm: aydın layihə strukturu, keyfiyyətli kod və yalnız tapşırığın
-                həlli üçün həqiqətən lazım olan alətlər. Tək, birbaşa sifarişçi ilə, vasitəçilərsiz və layihəni üçüncü
-                tərəf icraçılara ötürmədən işləyirəm. Tapşırığınız və ya ideyanız var? Gəlin onun həyata keçirilməsini
-                müzakirə edək.
-              </p>
-            </div>
-          </div>
-          <div>
-            <div class="principles-card">
-              <h3 class="principles-title">İş prinsiplərim</h3>
-              <ul class="principles-list">
-                <li class="principle-item">
-                  <span class="material-symbols-outlined principle-icon" data-icon="done_all">done_all</span>
-                  <span>Əvvəlcə tapşırığı tam araşdırıram, daha sonra müddəti və qiyməti təyin edirəm.</span>
+
+              <div class="pricing-meta">
+                <div>
+                  <span class="meta-label">Müddət</span>
+                  <span class="meta-value">5–7 iş günü</span>
+                </div>
+                <div>
+                  <span class="meta-label">Qiymət</span>
+                  <span class="meta-value meta-value--price">250 AZN-dən</span>
+                </div>
+              </div>
+
+              <ul class="feature-list">
+                <li class="feature-item">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"
+                    stroke-linejoin="round" aria-hidden="true">
+                    <polyline points="20 6 9 17 4 12"></polyline>
+                  </svg>
+                  <span>Müasir dizayn və təmiz HTML/CSS/JS kodlaşdırma</span>
                 </li>
-                <li class="principle-item">
-                  <span class="material-symbols-outlined principle-icon" data-icon="done_all">done_all</span>
-                  <span>Ödəniş işlər yerinə yetirildikcə, mərhələli şəkildə edilir.</span>
+                <li class="feature-item">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"
+                    stroke-linejoin="round" aria-hidden="true">
+                    <polyline points="20 6 9 17 4 12"></polyline>
+                  </svg>
+                  <span>Telefon və planşetlərə tam adaptiv uyğunlaşdırma</span>
                 </li>
-                <li class="principle-item">
-                  <span class="material-symbols-outlined principle-icon" data-icon="done_all">done_all</span>
-                  <span>Kodun düzgün işləməsinə və təhlükəsizliyinə zəmanət verirəm.</span>
+                <li class="feature-item">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"
+                    stroke-linejoin="round" aria-hidden="true">
+                    <polyline points="20 6 9 17 4 12"></polyline>
+                  </svg>
+                  <span>Müraciət forması</span>
                 </li>
-                <li class="principle-item">
-                  <span class="material-symbols-outlined principle-icon" data-icon="done_all">done_all</span>
-                  <span>İş saatlarında 15 dəqiqə ərzində cavab verirəm.</span>
+                <li class="feature-item">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"
+                    stroke-linejoin="round" aria-hidden="true">
+                    <polyline points="20 6 9 17 4 12"></polyline>
+                  </svg>
+                  <span>Domen və hosting quraşdırılması</span>
                 </li>
               </ul>
             </div>
-          </div>
-        </div>
-      </div>
-    </section>
-    <!-- SERVICES SECTION -->
-    <section class="section-wrap section-surface" id="services">
-      <div class="container">
-        <div class="section-header-center">
-          <div class="section-label">
-            Əsas istiqamətlər
-          </div>
-          <h2 class="section-title">
-            Veb-saytların hazırlanması və texniki dəstəyi
-          </h2>
-          <p class="section-subtitle">
-            Veb-saytlar hazırlayıram və hazır layihələrə texniki dəstək göstərirəm.
-          </p>
-        </div>
-        <div class="services-grid">
-          <div class="service-card">
-            <div>
-              <div class="service-topbar">
-                <span class="service-icon-wrap">
-                  <span class="material-symbols-outlined icon-24" data-icon="web">web</span>
-                </span>
-                <span class="chip-code">
-                  Sıfırdan hazırlanma
-                </span>
-              </div>
-              <h3 class="service-card-title">
-                Veb-saytların hazırlanması
-              </h3>
-              <p class="service-card-desc">
-                Vizitka saytlar və korporativ saytlar. Sayt telefon və planşetlərdə düzgün işləyir, mətnləri və
-                qiymətləri isə özünüz dəyişə bilərsiniz (admin paneli lazımdırsa).
-              </p>
-              <div class="checklist-wrap">
-                <div class="checklist-heading">Saytın hazırlanması prosesi:</div>
-                <div class="check-row">
-                  <span class="material-symbols-outlined check-icon" data-icon="check">check</span>
-                  <span>Saytın kodlaşdırılması və proqramlaşdırılması.</span>
-                </div>
-                <div class="check-row">
-                  <span class="material-symbols-outlined check-icon" data-icon="check">check</span>
-                  <span>Mobil cihazlara tam uyğunluq (telefon və planşetlər).</span>
-                </div>
-                <div class="check-row">
-                  <span class="material-symbols-outlined check-icon" data-icon="check">check</span>
-                  <span>Admin paneli (zərurət olduqda).</span>
-                </div>
-                <div class="check-row">
-                  <span class="material-symbols-outlined check-icon" data-icon="check">check</span>
-                  <span>Digər servislərlə inteqrasiya (zərurət olduqda).</span>
-                </div>
-              </div>
-              <div class="service-meta-box">
-                <span class="service-meta-label">Xidmət haqqı:</span>
-                <span class="service-meta-value">250 AZN - dən</span>
-              </div>
-            </div>
-            <a class="btn-card-wa" href="https://wa.me/994516828065" rel="noopener noreferrer" target="_blank"
-              onclick="gtag_report_conversion();fbq('track', 'Contact');">
-              <span class="material-symbols-outlined icon-18" data-icon="chat">chat</span>
-              <span>WhatsApp-da ətraflı öyrənin</span>
+
+            <a href="https://wa.me/994516828065" target="_blank"
+              onclick="gtag_report_conversion();fbq('track', 'Contact');" rel="noopener noreferrer"
+              class="btn btn-outline">
+              Sifariş et
             </a>
-          </div>
-          <div class="service-card">
+          </article>
+
+          <!-- Tier 2: Up to 10 pages -->
+          <article class="pricing-card pricing-card--featured">
             <div>
-              <div class="service-topbar">
-                <span class="service-icon-wrap">
-                  <span class="material-symbols-outlined icon-24" data-icon="build">build</span>
-                </span>
-                <span class="chip-code">
-                  Dəstək və idarəetmə
-                </span>
+              <div class="pricing-top">
+                <span class="pricing-tier-code">PAKET 02</span>
+                <span class="pricing-badge">Populyar seçim</span>
               </div>
-              <h3 class="service-card-title">
-                Veb-saytların dəstəklənməsi və inkişafı
-              </h3>
-              <p class="service-card-desc">
-                Saytın stabil işini təmin edirəm: xətaları həll edirəm, yeni bölmələr əlavə edirəm, funksionallığı
-                artırıram və təhlükəsizliyini qoruyuram.
+              <h3 class="pricing-title">10 səhifəyə qədər sayt</h3>
+              <p class="pricing-subtitle">
+                Şirkət, xidmət sahəsi və ya brend üçün tam strukturlaşdırılmış korporativ veb-sayt.
               </p>
-              <div class="checklist-wrap">
-                <div class="checklist-heading">Dəstək xidmətinə nələr daxildir:</div>
-                <div class="check-row">
-                  <span class="material-symbols-outlined check-icon" data-icon="check">check</span>
-                  <span>Xətaların və nasazlıqların aradan qaldırılması.</span>
+
+              <div class="pricing-meta">
+                <div>
+                  <span class="meta-label">Müddət</span>
+                  <span class="meta-value">10–14 iş günü</span>
                 </div>
-                <div class="check-row">
-                  <span class="material-symbols-outlined check-icon" data-icon="check">check</span>
-                  <span>Yeni səhifə, bölmə, blok, qiymət və mətnlərin əlavə edilməsi.</span>
-                </div>
-                <div class="check-row">
-                  <span class="material-symbols-outlined check-icon" data-icon="check">check</span>
-                  <span>Mövcud funksionallığın təkmilləşdirilməsi.</span>
-                </div>
-                <div class="check-row">
-                  <span class="material-symbols-outlined check-icon" data-icon="check">check</span>
-                  <span>Ehtiyat nüsxə (Backup) və təhlükəsizlik yoxlanışı.</span>
+                <div>
+                  <span class="meta-label">Qiymət</span>
+                  <span class="meta-value meta-value--price">550 AZN-dən</span>
                 </div>
               </div>
-              <div class="service-meta-box">
-                <span class="service-meta-label">Əməkdaşlıq formatı:</span>
-                <span class="service-meta-value">Aylıq abunəlik</span>
-              </div>
+
+              <ul class="feature-list">
+                <li class="feature-item">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"
+                    stroke-linejoin="round" aria-hidden="true">
+                    <polyline points="20 6 9 17 4 12"></polyline>
+                  </svg>
+                  <span>Xidmətlər, haqqımızda, portfolio və əlaqə bölmələri</span>
+                </li>
+                <li class="feature-item">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"
+                    stroke-linejoin="round" aria-hidden="true">
+                    <polyline points="20 6 9 17 4 12"></polyline>
+                  </svg>
+                  <span>Telefon və planşetlərə tam adaptiv uyğunlaşdırma</span>
+                </li>
+                <li class="feature-item">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"
+                    stroke-linejoin="round" aria-hidden="true">
+                    <polyline points="20 6 9 17 4 12"></polyline>
+                  </svg>
+                  <span>Müraciət forması</span>
+                </li>
+                <li class="feature-item">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"
+                    stroke-linejoin="round" aria-hidden="true">
+                    <polyline points="20 6 9 17 4 12"></polyline>
+                  </svg>
+                  <span>Domen və hosting quraşdırılması</span>
+                </li>
+              </ul>
             </div>
-            <a class="btn-card-wa" href="https://wa.me/994516828065" rel="noopener noreferrer" target="_blank"
-              onclick="gtag_report_conversion();fbq('track', 'Contact');">
-              <span class="material-symbols-outlined icon-18" data-icon="chat">chat</span>
-              <span>Ətraflı məlumat üçün WhatsApp-la əlaqə saxlayın</span>
+
+            <a href="https://wa.me/994516828065" target="_blank"
+              onclick="gtag_report_conversion();fbq('track', 'Contact');" rel="noopener noreferrer"
+              class="btn btn-outline">
+              Sifariş et
             </a>
+          </article>
+
+          <!-- Tier 3: Multi-page site -->
+          <article class="pricing-card">
+            <div>
+              <div class="pricing-top">
+                <span class="pricing-tier-code">PAKET 03</span>
+                <span class="pricing-badge">Fərdi arxitektura</span>
+              </div>
+              <h3 class="pricing-title">Çoxsəhifəli sayt</h3>
+              <p class="pricing-subtitle">
+                Məhsul kataloqu, elan portalı, şəxsi kabinet və ya xüsusi biznes məntiqli onlayn servis.
+              </p>
+
+              <div class="pricing-meta">
+                <div>
+                  <span class="meta-label">Müddət</span>
+                  <span class="meta-value">20–30 iş günü</span>
+                </div>
+                <div>
+                  <span class="meta-label">Qiymət</span>
+                  <span class="meta-value meta-value--price">1500 AZN-dən</span>
+                </div>
+              </div>
+
+              <ul class="feature-list">
+                <li class="feature-item">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"
+                    stroke-linejoin="round" aria-hidden="true">
+                    <polyline points="20 6 9 17 4 12"></polyline>
+                  </svg>
+                  <span>Limitsiz səhifəli sayt</span>
+                </li>
+                <li class="feature-item">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"
+                    stroke-linejoin="round" aria-hidden="true">
+                    <polyline points="20 6 9 17 4 12"></polyline>
+                  </svg>
+                  <span>Dinamik filtrlər, axtarış sistemi və istifadəçi kabineti</span>
+                </li>
+                <li class="feature-item">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"
+                    stroke-linejoin="round" aria-hidden="true">
+                    <polyline points="20 6 9 17 4 12"></polyline>
+                  </svg>
+                  <span>Ödəniş sistemləri və kənar API-lərla inteqrasiya</span>
+                </li>
+                <li class="feature-item">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"
+                    stroke-linejoin="round" aria-hidden="true">
+                    <polyline points="20 6 9 17 4 12"></polyline>
+                  </svg>
+                  <span>Yüksək yükləmə optimizasiyası və ehtiyat nüsxə sistemi</span>
+                </li>
+              </ul>
+            </div>
+
+            <a href="https://wa.me/994516828065" target="_blank"
+              onclick="gtag_report_conversion();fbq('track', 'Contact');" rel="noopener noreferrer"
+              class="btn btn-outline">
+              Sifariş et
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Collaboration Benefits -->
+    <section id="benefits" class="section section--surface">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Birbaşa əməkdaşlıq</span>
+          <h2 class="section-title">Mənimlə işlədikdə nə əldə edirsiniz?</h2>
+        </div>
+
+        <div class="benefits-grid">
+          <div class="benefit-card">
+            <div class="benefit-icon-box" aria-hidden="true">
+              <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+              </svg>
+            </div>
+            <h3>Vasitəçisiz dialoq</h3>
+            <p>Tapşırığı və düzəlişləri birbaşa WhatsApp-da, vasitəçisiz müzakirə edirik.
+            </p>
+          </div>
+
+          <div class="benefit-card">
+            <div class="benefit-icon-box" aria-hidden="true">
+              <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="16 18 22 12 16 6"></polyline>
+                <polyline points="8 6 2 12 8 18"></polyline>
+              </svg>
+            </div>
+            <h3>Dəqiq texniki icra</h3>
+            <p>Saytın həm görünən hissəsi, həm də server məntiqi biznesinizin real tələblərinə uyğun sıfırdan qurulur.
+            </p>
+          </div>
+
+          <div class="benefit-card">
+            <div class="benefit-icon-box" aria-hidden="true">
+              <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="5" width="20" height="14" rx="2"></rect>
+                <line x1="2" y1="10" x2="22" y2="10"></line>
+              </svg>
+            </div>
+            <h3>Sabit və şəffaf büdcə</h3>
+            <p>İş mərhələlərə bölünür və siz hər mərhələ yerinə yetirildikcə ödəniş edirsiniz. Mərhələlərin dəyəri işə
+              başlamazdan əvvəl razılaşdırılır.</p>
+          </div>
+
+          <div class="benefit-card">
+            <div class="benefit-icon-box" aria-hidden="true">
+              <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+              </svg>
+            </div>
+            <h3>Məsuliyyət</h3>
+            <p>Layihə istifadəyə verildikdən sonra səhvlərin aradan qaldırılması təmin edilir və təhlükəsizliyinə
+              zəmanət verilir.</p>
           </div>
         </div>
       </div>
     </section>
-    <section class="section-wrap section-white" id="advantages">
+
+    <!-- Portfolio -->
+    <section id="portfolio" class="section">
       <div class="container">
-        <div class="section-header-center">
-          <div class="section-label">
-            Birbaşa əməkdaşlıq
-          </div>
-          <h2 class="section-title">
-            Mənimlə işlədikdə nə əldə edirsiniz?
-          </h2>
-          <p class="section-subtitle">
-            Siz kodu yazan şəxslə birbaşa ünsiyyət qurursunuz və nə üçün ödəniş etdiyinizi dəqiq bilirsiniz.
-          </p>
-        </div>
-        <div class="advantages-grid">
-          <div class="adv-card">
-            <div>
-              <div class="adv-icon-box">
-                <span class="material-symbols-outlined icon-24" data-icon="forum">forum</span>
-              </div>
-              <h3 class="adv-title">Birbaşa dialoq</h3>
-              <p class="adv-desc">
-                Tapşırığı və düzəlişləri birbaşa WhatsApp-da, vasitəçisiz müzakirə edirik.
-              </p>
-            </div>
-            <div class="adv-footer">
-              WhatsApp-da operativ cavab
-            </div>
-          </div>
-          <div class="adv-card">
-            <div>
-              <div class="adv-icon-box">
-                <span class="material-symbols-outlined icon-24" data-icon="code">code</span>
-              </div>
-              <h3 class="adv-title">Xidmətlərim</h3>
-              <p class="adv-desc">
-                Yalnız saytların hazırlanması və dəstək xidməti: proqramlaşdırma və təkmilləşdirmə.
-              </p>
-            </div>
-            <div class="adv-footer">
-              Tapşırığa uyğun dəqiq həllər
-            </div>
-          </div>
-          <div class="adv-card">
-            <div>
-              <div class="adv-icon-box">
-                <span class="material-symbols-outlined icon-24" data-icon="payments">payments</span>
-              </div>
-              <h3 class="adv-title">Şərtlərin şəffaflığı</h3>
-              <p class="adv-desc">
-                İş mərhələlərə bölünür və siz hər mərhələ yerinə yetirildikcə ödəniş edirsiniz. Mərhələlərin dəyəri işə
-                başlamazdan əvvəl razılaşdırılır.
-              </p>
-            </div>
-            <div class="adv-footer">
-              Başlanğıcdan əvvəl qiymətin təmin edilməsi
-            </div>
-          </div>
-          <div class="adv-card">
-            <div>
-              <div class="adv-icon-box">
-                <span class="material-symbols-outlined icon-24" data-icon="verified">verified</span>
-              </div>
-              <h3 class="adv-title">Məsuliyyət</h3>
-              <p class="adv-desc">
-                Layihə istifadəyə verildikdən sonra səhvlərin aradan qaldırılması təmin edilir və təhlükəsizliyinə
-                zəmanət verilir.
-              </p>
-            </div>
-            <div class="adv-footer">
-              Keyfiyyətə nəzarət
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-    <!-- PORTFOLIO SECTION -->
-    <section class="section-wrap section-surface" id="portfolio">
-      <div class="container">
-        <div class="section-header-center">
-          <div class="section-label">
-            Layihələr portfoliosu
-          </div>
-          <h2 class="section-title">
-            Hazırladığım layihələr.
-          </h2>
-          <p class="section-subtitle">
+        <div class="section-header">
+          <span class="section-eyebrow">Portfolio</span>
+          <h2 class="section-title">Hazırladığım layihələr</h2>
+          <p class="section-lead">
             Real layihələr: vizitka saytlardan onlayn servislərə qədər.
           </p>
         </div>
+
         <div class="portfolio-grid">
-          <div class="portfolio-card">
-            <div>
-              <div class="project-img-frame">
-                <img alt="LADA avtomobillərinin Azərbaycandakı baş idxalçısı və rəsmi distribyutoru"
-                  class="project-card-img" src="/src/img/xazar-lada-p.jpg" loading="lazy"
-                  data-full-image="/src/img/xazar-lada.jpg" />
+          <!-- 1. LADA (Live Link) -->
+          <article class="project-card">
+            <div class="project-preview">
+              <img src="/src/img/xazar-lada-p.jpg" alt="LADA Azərbaycan rəsmi distribyutor saytı">
+              <button type="button" class="project-preview-btn" data-lightbox-src="/src/img/xazar-lada.jpg"
+                data-lightbox-title="LADA Azərbaycan — Rəsmi distribyutor saytı"
+                aria-label="LADA layihəsinin skrinşotunu böyüt">
+                <span class="preview-chip">Böyüt</span>
+              </button>
+            </div>
+            <div class="project-body">
+              <div>
+                <h3 class="project-title">LADA avtomobillərinin Azərbaycandakı rəsmi distribyutoru</h3>
+                <p class="project-desc">Avtomobil kataloqu, komplektasiyalar və texniki göstəricilərlə təchiz olunmuş
+                  çoxsəhifəli korporativ portal.</p>
               </div>
-              <h3 class="project-title">
-                LADA avtomobillərinin Azərbaycandakı baş idxalçısı və rəsmi distribyutoru
-              </h3>
-              <p class="project-desc">
-                LADA idxalçısının çoxsəhifəli saytı: avtomobil kataloqu, komplektasiyalar və texniki göstəricilər.
-              </p>
-              <div style="display: flex; justify-content: space-between;">
+              <div class="project-footer">
                 <div class="project-tags">
-                  <span class="project-tag">HTML</span>
-                  <span class="project-tag">CSS</span>
-                  <span class="project-tag">JavaScript</span>
-                  <span class="project-tag">PHP</span>
-                  <span class="project-tag">MySQL</span>
+                  <span class="tag-mono">HTML</span>
+                  <span class="tag-mono">CSS</span>
+                  <span class="tag-mono">JS</span>
+                  <span class="tag-mono">PHP</span>
+                  <span class="tag-mono">MySQL</span>
                 </div>
-                <div class="project-link">
-                  <a href="https://xazar-lada.az" target="_blank"
-                    style="padding: 10px; background: #3498db; color: #fff; text-decoration: none; border-radius: 4px; font-size: 14px;"
-                    rel="noopener noreferrer">
-                    Sayta keçid
-                  </a>
+                <a href="https://xazar-lada.az/" target="_blank" rel="noopener noreferrer"
+                  class="btn btn-primary btn-sm">
+                  <span>Sayta keçid</span>
+                  <svg class="icon-svg" style="width:14px;height:14px;" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                    aria-hidden="true">
+                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                    <polyline points="15 3 21 3 21 9"></polyline>
+                    <line x1="10" y1="14" x2="21" y2="3"></line>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 2. Avtobaza (Screenshot only) -->
+          <article class="project-card">
+            <div class="project-preview">
+              <img src="/src/img/avtobaza-p.jpg" alt="Nəqliyyat vasitələrinin elanları saytı skrinşotu">
+              <button type="button" class="project-preview-btn" data-lightbox-src="/src/img/avtobaza.jpg"
+                data-lightbox-title="Nəqliyyat vasitələrinin pulsuz elanları portalı"
+                aria-label="Avtobaza skrinşotunu böyüt">
+                <span class="preview-chip">Böyüt</span>
+              </button>
+            </div>
+            <div class="project-body">
+              <div>
+                <h3 class="project-title">Nəqliyyat vasitələrinin pulsuz elanları portalı</h3>
+                <p class="project-desc">Avtomobil alqı-satqısı üçün çoxparametrlı filtr axtarışı və istifadəçi şəxsi
+                  kabineti olan elan platforması.</p>
+              </div>
+              <div class="project-footer">
+                <div class="project-tags">
+                  <span class="tag-mono">HTML</span>
+                  <span class="tag-mono">CSS</span>
+                  <span class="tag-mono">JS</span>
+                  <span class="tag-mono">PHP</span>
+                  <span class="tag-mono">Redis</span>
+                  <span class="tag-mono">MySQL</span>
                 </div>
+                <button type="button" class="btn btn-outline btn-sm" data-lightbox-src="/src/img/avtobaza.jpg"
+                  data-lightbox-title="Nəqliyyat vasitələrinin pulsuz elanları portalı">
+                  Böyüt
+                </button>
               </div>
             </div>
-          </div>
-          <div class="portfolio-card">
-            <div>
-              <div class="project-img-frame">
-                <img alt="Nəqliyyat vasitələrinin pulsuz elanları saytı" class="project-card-img"
-                  src="/src/img/avtobaza-p.jpg" loading="lazy" data-full-image="/src/img/avtobaza.jpg" />
+          </article>
+
+          <!-- 3. TurboRent (Screenshot only) -->
+          <article class="project-card">
+            <div class="project-preview">
+              <img src="/src/img/turborent-p.png" alt="Avtomobil icarəsi platforması skrinşotu">
+              <button type="button" class="project-preview-btn" data-lightbox-src="/src/img/turborent.png"
+                data-lightbox-title="Avtomobil icarəsi üzrə elan və bronlaşdırma saytı"
+                aria-label="TurboRent skrinşotunu böyüt">
+                <span class="preview-chip">Böyüt</span>
+              </button>
+            </div>
+            <div class="project-body">
+              <div>
+                <h3 class="project-title">Avtomobil icarəsi üzrə onlayn platforma</h3>
+                <p class="project-desc">Günlük və uzunmüddətli kirayə elanları, tarixə görə filtrləmə və müştəri
+                  kabineti funksionallığı.</p>
               </div>
-              <h3 class="project-title">
-                Nəqliyyat vasitələrinin pulsuz elanları saytı
-              </h3>
-              <p class="project-desc">
-                Avtomobil satışı üzrə pulsuz elanlar saytı: filtrlərlə axtarış və şəxsi kabinet.
-              </p>
-              <div class="project-tags">
-                <span class="project-tag">HTML</span>
-                <span class="project-tag">CSS</span>
-                <span class="project-tag">JavaScript</span>
-                <span class="project-tag">PHP</span>
-                <span class="project-tag">REDIS</span>
-                <span class="project-tag">MySQL</span>
+              <div class="project-footer">
+                <div class="project-tags">
+                  <span class="tag-mono">HTML</span>
+                  <span class="tag-mono">CSS</span>
+                  <span class="tag-mono">JS</span>
+                  <span class="tag-mono">PHP</span>
+                  <span class="tag-mono">Redis</span>
+                  <span class="tag-mono">MySQL</span>
+                </div>
+                <button type="button" class="btn btn-outline btn-sm" data-lightbox-src="/src/img/turborent.png"
+                  data-lightbox-title="Avtomobil icarəsi üzrə onlayn platforma">
+                  Böyüt
+                </button>
               </div>
             </div>
-          </div>
-          <div class="portfolio-card">
-            <div>
-              <div class="project-img-frame">
-                <img alt="Avtomobil icarəsi üzrə pulsuz elanlar saytı" class="project-card-img"
-                  src="/src/img/turborent-p.png" loading="lazy" data-full-image="/src/img/turborent.png" />
+          </article>
+
+          <!-- 4. EcoMan (Screenshot only) -->
+          <article class="project-card">
+            <div class="project-preview">
+              <img src="/src/img/ecoman-p.png" alt="Təmizlik şirkətinin saytı skrinşotu">
+              <button type="button" class="project-preview-btn" data-lightbox-src="/src/img/ecoman.png"
+                data-lightbox-title="Klininq və təmizlik şirkətinin korporativ saytı"
+                aria-label="Təmizlik şirkəti skrinşotunu böyüt">
+                <span class="preview-chip">Böyüt</span>
+              </button>
+            </div>
+            <div class="project-body">
+              <div>
+                <h3 class="project-title">Klininq şirkətinin korporativ saytı</h3>
+                <p class="project-desc">Yaşayış və ofis sahələrinin təmizliyi üzrə xidmət paketləri, qiymət cədvəli və
+                  sürətli sifariş forması.</p>
               </div>
-              <h3 class="project-title">
-                Avtomobil icarəsi üzrə pulsuz elanlar saytı.
-              </h3>
-              <p class="project-desc">
-                Avtomobil icarəsi üzrə pulsuz elanlar saytı: filtrlərlə axtarış və şəxsi kabinet.
-              </p>
-              <div class="project-tags">
-                <span class="project-tag">HTML</span>
-                <span class="project-tag">CSS</span>
-                <span class="project-tag">JavaScript</span>
-                <span class="project-tag">PHP</span>
-                <span class="project-tag">REDIS</span>
-                <span class="project-tag">MySQL</span>
+              <div class="project-footer">
+                <div class="project-tags">
+                  <span class="tag-mono">HTML</span>
+                  <span class="tag-mono">CSS</span>
+                  <span class="tag-mono">JS</span>
+                  <span class="tag-mono">PHP</span>
+                  <span class="tag-mono">MySQL</span>
+                </div>
+                <button type="button" class="btn btn-outline btn-sm" data-lightbox-src="/src/img/ecoman.png"
+                  data-lightbox-title="Klininq şirkətinin korporativ saytı">
+                  Böyüt
+                </button>
               </div>
             </div>
-          </div>
-          <div class="portfolio-card">
-            <div>
-              <div class="project-img-frame">
-                <img alt="Təmizlik şirkətinin saytı" class="project-card-img" src="/src/img/ecoman-p.png" loading="lazy"
-                  data-full-image="/src/img/ecoman.png" />
+          </article>
+
+          <!-- 5. Xalcaci (Screenshot only) -->
+          <article class="project-card">
+            <div class="project-preview">
+              <img src="/src/img/xalcaci-p.jpg" alt="Xalça təmizləmə şirkətinin saytı skrinşotu">
+              <button type="button" class="project-preview-btn" data-lightbox-src="/src/img/xalcaci.jpg"
+                data-lightbox-title="Xalça təmizləmə xidmətinin veb-saytı"
+                aria-label="Xalça təmizləmə saytı skrinşotunu böyüt">
+                <span class="preview-chip">Böyüt</span>
+              </button>
+            </div>
+            <div class="project-body">
+              <div>
+                <h3 class="project-title">Xalça təmizləmə xidmətinin veb-saytı</h3>
+                <p class="project-desc">Xidmət mərhələlərinin izahı, sahəyə görə qiymət hesablama və geri zəng sifarişi
+                  bölmələri.</p>
               </div>
-              <h3 class="project-title">
-                Təmizlik şirkətinin saytı
-              </h3>
-              <p class="project-desc">
-                Klininq şirkətinin çoxsəhifəli saytı: xidmətlərin təsviri və əks-əlaqə forması.
-              </p>
-              <div class="project-tags">
-                <span class="project-tag">HTML</span>
-                <span class="project-tag">CSS</span>
-                <span class="project-tag">JavaScript</span>
-                <span class="project-tag">PHP</span>
-                <span class="project-tag">MySQL</span>
+              <div class="project-footer">
+                <div class="project-tags">
+                  <span class="tag-mono">HTML</span>
+                  <span class="tag-mono">CSS</span>
+                  <span class="tag-mono">JS</span>
+                  <span class="tag-mono">PHP</span>
+                  <span class="tag-mono">MySQL</span>
+                </div>
+                <button type="button" class="btn btn-outline btn-sm" data-lightbox-src="/src/img/xalcaci.jpg"
+                  data-lightbox-title="Xalça təmizləmə xidmətinin veb-saytı">
+                  Böyüt
+                </button>
               </div>
             </div>
-          </div>
-          <div class="portfolio-card">
-            <div>
-              <div class="project-img-frame">
-                <img alt="Xalça təmizləmə şirkətinin saytı" class="project-card-img" src="/src/img/xalcaci-p.jpg"
-                  loading="lazy" data-full-image="/src/img/xalcaci.jpg" />
+          </article>
+
+          <!-- 6. GSolutions (Screenshot only) -->
+          <article class="project-card">
+            <div class="project-preview">
+              <img src="/src/img/gsolutions-p.jpg" alt="Kimyəvi məhsullar idxalçısının saytı skrinşotu">
+              <button type="button" class="project-preview-btn" data-lightbox-src="/src/img/gsolutions.jpg"
+                data-lightbox-title="Kimyəvi məhsullar idxalçısının B2B kataloqu"
+                aria-label="Kimyəvi məhsullar kataloqu skrinşotunu böyüt">
+                <span class="preview-chip">Böyüt</span>
+              </button>
+            </div>
+            <div class="project-body">
+              <div>
+                <h3 class="project-title">Kimyəvi məhsullar idxalçısının B2B kataloqu</h3>
+                <p class="project-desc">Sənaye məhsullarının kateqoriyalı kataloqu, texniki pasportlar və topdan satış
+                  müraciət sistemi.</p>
               </div>
-              <h3 class="project-title">
-                Xalça təmizləmə şirkətinin saytı
-              </h3>
-              <p class="project-desc">
-                Xalça təmizləmə şirkətinin çoxsəhifəli saytı: xidmətlərin təsviri və əks-əlaqə forması.
-              </p>
-              <div class="project-tags">
-                <span class="project-tag">HTML</span>
-                <span class="project-tag">CSS</span>
-                <span class="project-tag">JavaScript</span>
-                <span class="project-tag">PHP</span>
-                <span class="project-tag">MySQL</span>
+              <div class="project-footer">
+                <div class="project-tags">
+                  <span class="tag-mono">HTML</span>
+                  <span class="tag-mono">CSS</span>
+                  <span class="tag-mono">JS</span>
+                  <span class="tag-mono">PHP</span>
+                  <span class="tag-mono">MySQL</span>
+                </div>
+                <button type="button" class="btn btn-outline btn-sm" data-lightbox-src="/src/img/gsolutions.jpg"
+                  data-lightbox-title="Kimyəvi məhsullar idxalçısının B2B kataloqu">
+                  Böyüt
+                </button>
               </div>
             </div>
-          </div>
-          <div class="portfolio-card">
-            <div>
-              <div class="project-img-frame">
-                <img alt="Kimyəvi məhsullar idxalçısının saytı" class="project-card-img" src="/src/img/gsolutions-p.jpg"
-                  loading="lazy" data-full-image="/src/img/gsolutions.jpg" />
+          </article>
+
+          <!-- 7. MSGR (Screenshot only) -->
+          <article class="project-card">
+            <div class="project-preview">
+              <img src="/src/img/msgr-top-p.png" alt="Portfolio yaratmaq üçün onlayn servis skrinşotu">
+              <button type="button" class="project-preview-btn" data-lightbox-src="/src/img/msgr-top.png"
+                data-lightbox-title="Onlayn portfolio konstruktoru servisi"
+                aria-label="Portfolio konstruktoru skrinşotunu böyüt">
+                <span class="preview-chip">Böyüt</span>
+              </button>
+            </div>
+            <div class="project-body">
+              <div>
+                <h3 class="project-title">Onlayn portfolio yaratma servisi</h3>
+                <p class="project-desc">İstifadəçilər üçün hazır şablon seçimi, real vaxtda məzmun redaktəsi və fərdi
+                  keçid yaradılması.</p>
               </div>
-              <h3 class="project-title">
-                Kimyəvi məhsullar idxalçısının saytı
-              </h3>
-              <p class="project-desc">
-                Kimyəvi məhsullar idxalçısının saytı: məhsul kataloqu və onlayn müraciət.
-              </p>
-              <div class="project-tags">
-                <span class="project-tag">HTML</span>
-                <span class="project-tag">CSS</span>
-                <span class="project-tag">JavaScript</span>
-                <span class="project-tag">PHP</span>
-                <span class="project-tag">MySQL</span>
+              <div class="project-footer">
+                <div class="project-tags">
+                  <span class="tag-mono">HTML</span>
+                  <span class="tag-mono">CSS</span>
+                  <span class="tag-mono">JS</span>
+                  <span class="tag-mono">PHP</span>
+                  <span class="tag-mono">Redis</span>
+                  <span class="tag-mono">MySQL</span>
+                </div>
+                <button type="button" class="btn btn-outline btn-sm" data-lightbox-src="/src/img/msgr-top.png"
+                  data-lightbox-title="Onlayn portfolio yaratma servisi">
+                  Böyüt
+                </button>
               </div>
             </div>
-          </div>
-          <div class="portfolio-card">
-            <div>
-              <div class="project-img-frame">
-                <img alt="Portfolio yaratmaq üçün onlayn servis" class="project-card-img" src="/src/img/msgr-top-p.png"
-                  loading="lazy" data-full-image="/src/img/msgr-top.png" />
+          </article>
+
+          <!-- 8. Nyslott (Screenshot only) -->
+          <article class="project-card">
+            <div class="project-preview">
+              <img src="/src/img/nyslott-fest-p.png" alt="Tur təşkilatçısının saytı skrinşotu">
+              <button type="button" class="project-preview-btn" data-lightbox-src="/src/img/nyslott-fest.png"
+                data-lightbox-title="Savonlinna opera festivalına turların təşkili saytı"
+                aria-label="Tur təşkilatçısı saytı skrinşotunu böyüt">
+                <span class="preview-chip">Böyüt</span>
+              </button>
+            </div>
+            <div class="project-body">
+              <div>
+                <h3 class="project-title">Beynəlxalq festival turları platforması</h3>
+                <p class="project-desc">Savonlinna opera festivalına səyahət paketləri, proqram cədvəli və onlayn
+                  rezervasiya sorğusu.</p>
               </div>
-              <h3 class="project-title">
-                Portfolio yaratmaq üçün onlayn servis
-              </h3>
-              <p class="project-desc">
-                Onlayn portfolio yaratmaq üçün servis: şablon seçimi və məzmunun dəyişdirilməsi.
-              </p>
-              <div class="project-tags">
-                <span class="project-tag">HTML</span>
-                <span class="project-tag">CSS</span>
-                <span class="project-tag">JavaScript</span>
-                <span class="project-tag">PHP</span>
-                <span class="project-tag">REDIS</span>
-                <span class="project-tag">MySQL</span>
+              <div class="project-footer">
+                <div class="project-tags">
+                  <span class="tag-mono">HTML</span>
+                  <span class="tag-mono">CSS</span>
+                  <span class="tag-mono">JS</span>
+                  <span class="tag-mono">PHP</span>
+                  <span class="tag-mono">MySQL</span>
+                </div>
+                <button type="button" class="btn btn-outline btn-sm" data-lightbox-src="/src/img/nyslott-fest.png"
+                  data-lightbox-title="Beynəlxalq festival turları platforması">
+                  Böyüt
+                </button>
               </div>
             </div>
-          </div>
-          <div class="portfolio-card">
-            <div>
-              <div class="project-img-frame">
-                <img alt="Tur təşkilatçısının saytı" class="project-card-img" src="/src/img/nyslott-fest-p.png"
-                  loading="lazy" data-full-image="/src/img/nyslott-fest.png" />
-              </div>
-              <h3 class="project-title">
-                Tur təşkilatçısının saytı
-              </h3>
-              <p class="project-desc">
-                Savonlinnada keçirilən beynəlxalq opera festivalına turların təşkilatçısı üçün sayt.
-              </p>
-              <div class="project-tags">
-                <span class="project-tag">HTML</span>
-                <span class="project-tag">CSS</span>
-                <span class="project-tag">JavaScript</span>
-                <span class="project-tag">PHP</span>
-                <span class="project-tag">MySQL</span>
-              </div>
-            </div>
-          </div>
+          </article>
         </div>
       </div>
     </section>
-    <section class="section-wrap section-white" id="contacts">
+
+    <!-- Contact CTA -->
+    <section id="contact" class="section section--low">
       <div class="container">
-        <div class="cta-banner">
-          <div class="cta-glow"></div>
-          <div class="cta-inner">
-            <div class="tech-pill cta-pill">
-              Layihəyə start
-            </div>
-            <h2 class="section-title cta-title">
-              Layihəniz var, yoxsa sayta texniki dəstək lazımdır?
-            </h2>
-            <p class="hero-desc cta-desc">
+        <div class="cta-box">
+          <div class="cta-copy">
+            <span class="section-eyebrow">Layihəyə start</span>
+            <h2>Yeni sayt sifariş etmək və ya mövcud saytı yeniləmək istəyirsiniz?</h2>
+            <p>
               WhatsApp-da yazın və tapşırıq layihəniz haqqında məlumat verin.
             </p>
-            <div class="cta-buttons">
-              <a class="btn-cta-wa" href="https://wa.me/994516828065" rel="noopener noreferrer" target="_blank"
-                onclick="gtag_report_conversion();fbq('track', 'Contact');">
-                <span class="material-symbols-outlined icon-24" data-icon="chat">chat</span>
-                <span>WhatsApp-da yazın</span>
-              </a>
-            </div>
-            <div class="phone-contact">
-              <span class="material-symbols-outlined phone-icon" data-icon="call">call</span>
-              <span>Phone: <a href="tel:+994516828065">(51) 682-80-65</a></span>
-            </div>
+          </div>
+          <div class="cta-actions">
+            <a href="https://wa.me/994516828065" target="_blank"
+              onclick="gtag_report_conversion();fbq('track', 'Contact');" rel="noopener noreferrer"
+              class="btn btn-primary">
+              WhatsApp-da yazın
+            </a>
+            <a href="tel:+994516828065" class="phone-link">
+              <svg class="icon-svg" style="width:16px;height:16px;" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                aria-hidden="true">
+                <path
+                  d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 2 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z">
+                </path>
+              </svg>
+              <span>(51) 682-80-65</span>
+            </a>
           </div>
         </div>
       </div>
     </section>
   </main>
-  <!-- FOOTER -->
+
+  <!-- Footer -->
   <footer class="site-footer">
     <div class="container footer-inner">
-      <div class="footer-brand">
-        <div class="footer-title">
-          WebArtisan
-        </div>
-        <p class="footer-copy">
-          © <span id="copyright-year"></span> Biznes üçün saytların hazırlanması və texniki dəstək.
-        </p>
+      <div class="brand">
+        <svg class="brand-mark" style="width:32px;height:32px;" viewBox="0 0 40 40" fill="none"
+          xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <rect width="40" height="40" rx="6" fill="#00288E"></rect>
+          <path d="M10 14L14.5 26L18.5 16L22.5 26L27 14" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round"
+            stroke-linejoin="round"></path>
+          <circle cx="30.5" cy="25.5" r="2.5" fill="#FE932C"></circle>
+        </svg>
+        <span class="footer-copy">© <span id="copyright-year"></span> WebArtisan. Biznes üçün saytların
+          hazırlanması.</span>
       </div>
-      <div class="footer-links">
-        <a class="footer-link" href="#about">Haqqımda</a>
-        <a class="footer-link" href="#services">Xidmətlər</a>
-        <a class="footer-link" href="#advantages">Üstünlüklər</a>
-        <a class="footer-link" href="#portfolio">Portfolio</a>
-        <a class="footer-link" href="#contacts">Əlaqə</a>
-        <a class="footer-link" href="/agreement.html">Məxfilik Siyasəti</a>
-      </div>
+      <nav class="footer-nav" aria-label="Alt naviqasiya">
+        <a href="https://webartisan.one/agreement.html">Məxfilik Siyasəti</a>
+      </nav>
     </div>
   </footer>
-  <div class="floating-wa">
-    <a aria-label="Чат в WhatsApp" class="floating-wa-btn" href="https://wa.me/994516828065" rel="noopener noreferrer"
-      target="_blank" onclick="gtag_report_conversion();fbq('track', 'Contact');">
-      <div class="wa-avatar">
-        <span class="material-symbols-outlined icon-20" data-icon="chat">chat</span>
-        <span class="wa-online-dot"></span>
+
+  <!-- Screenshot Lightbox Modal -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightboxTitle" hidden>
+    <div class="lightbox-dialog">
+      <div class="lightbox-header">
+        <h3 class="lightbox-title" id="lightboxTitle">Layihə skrinşotu</h3>
+        <button type="button" class="lightbox-close" id="lightboxClose" aria-label="Bağla">
+          <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
       </div>
-      <div class="wa-info">
-        <span class="wa-name">Online</span>
-        <span class="wa-subtext">WhatsApp-da yazın</span>
+      <div class="lightbox-body">
+        <img id="lightboxImage" src alt>
       </div>
-    </a>
-  </div>
-  <!-- Image Lightbox -->
-  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Просмотр изображения" hidden>
-    <div class="lightbox-backdrop" data-lightbox-close></div>
-    <button class="lightbox-close" type="button" aria-label="Закрыть" data-lightbox-close>
-      <span class="material-symbols-outlined icon-24">close</span>
-    </button>
-    <div class="lightbox-stage">
-      <div class="lightbox-loader" id="lightbox-loader"></div>
-      <img class="lightbox-img" id="lightbox-img" alt="" />
     </div>
   </div>
-  <script src="/src/js/main.js"></script>
+  <script src="/src/js/main.js" defer></script>
 </body>
 
 </html>
