@@ -3,9 +3,6 @@
         --color-primary-hover: #1E40AF;
         --color-on-primary: #FFFFFF;
         --color-primary-soft: #EEF2FF;
-        --color-accent: #D97707;
-        --color-accent-soft: #FFEDE3;
-        --color-accent-text: #6E3900;
         --color-success: #0F766E;
 
         --color-bg: #F8F9FB;
@@ -315,9 +312,9 @@
         align-items: center;
         gap: 8px;
         padding: 6px 12px;
-        background-color: var(--color-accent-soft);
-        color: var(--color-accent-text);
-        border: 1px solid #F7C79E;
+        background-color: #0ecf1e;
+        color: #fff;
+        border: 1px solid #0e6c02;
         border-radius: var(--radius-sm);
         font-family: var(--font-mono);
         font-size: 12px;
@@ -329,7 +326,7 @@
         width: 8px;
         height: 8px;
         border-radius: var(--radius-full);
-        background-color: var(--color-accent);
+        background-color: #01830c;
     }
 
     .hero-title {
