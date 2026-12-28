@@ -22,7 +22,7 @@
             }
         });
 
-        var mobileLinks = mobileDrawer.querySelectorAll('a');
+        var mobileLinks = mobileDrawer.querySelectorAll('a.mobile-nav-link');
         mobileLinks.forEach(function (link) {
             link.addEventListener('click', function (event) {
                 event.preventDefault();
